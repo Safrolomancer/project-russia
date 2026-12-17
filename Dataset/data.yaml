@@ -1,0 +1,8 @@
+path: /Users/matvii/Desktop/Project Russia/Dataset
+train: train_split.txt
+val: val_split.txt
+names:
+  0: Infantry Fighting Vehicles
+  1: Tanks
+  2: Armoured Personnel Carries
+

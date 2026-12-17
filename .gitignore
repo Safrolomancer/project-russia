@@ -1,0 +1,10 @@
+venv/
+runs/
+*.pt
+*.cache
+.DS_Store
+*.jpg
+*.jpeg
+*.png
+*.zip
+__pycache__/

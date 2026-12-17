@@ -1,7 +1,7 @@
 from pathlib import Path
 
-FOLDER = "/Users/matvii/Desktop/Project Russia/Dataset/APC"
-NAME = "APC"
+FOLDER = "/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background"
+NAME = "background"
 START = 1
 EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif", ".heic"}
 

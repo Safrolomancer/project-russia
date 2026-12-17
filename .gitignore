@@ -8,3 +8,4 @@ runs/
 *.png
 *.zip
 __pycache__/
+cache_fiftyone/

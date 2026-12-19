@@ -1,6 +1,6 @@
 from pathlib import Path
 
-FOLDER = "/Users/matvii/Desktop/Project Russia/testPhoto"
+FOLDER = Path(__file__).resolve().parent.parent / "testPhoto"
 NAME = "test"
 START = 1
 EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif", ".heic"}

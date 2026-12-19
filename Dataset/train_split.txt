@@ -1,166 +1,166 @@
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC29.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC21.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC10.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC25.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC7.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC3.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC30.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC9.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC22.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC6.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC12.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC27.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC8.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC13.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC5.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC15.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC26.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC2.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC4.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC18.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC32.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC20.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC23.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC24.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC17.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC11.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC33.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC31.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background67.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background81.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background54.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background20.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background69.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background2.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background55.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background13.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background44.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background5.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background59.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background7.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background98.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background91.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background16.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background9.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background23.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background31.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background40.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background46.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background107.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background75.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background4.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background92.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background102.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background8.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background15.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background65.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background36.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background100.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background49.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background11.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background68.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background70.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background90.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background79.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background19.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background95.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background85.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background62.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background103.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background72.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background33.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background94.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background83.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background14.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background34.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background35.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background12.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background57.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background6.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background97.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background108.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background86.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background52.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background63.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background17.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background28.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background26.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background66.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background22.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background106.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background38.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background29.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background39.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background58.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background96.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background1.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background73.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background78.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background82.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background47.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background84.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background109.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background10.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background93.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background105.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background30.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background60.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background51.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background56.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background64.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background24.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background74.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background71.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background37.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background50.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background41.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV22.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV23.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV5.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV2.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV18.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV30.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV9.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV21.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV14.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV3.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV20.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV8.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV7.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV15.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV12.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV1.jpeg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV11.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV29.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV27.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV25.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV28.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV26.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV6.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV10.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank30.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank8.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank13.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank5.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank15.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank6.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank24.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank29.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank1.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank22.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank9.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank14.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank7.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank2.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank18.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank28.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank31.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank16.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank11.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank17.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank4.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank12.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank27.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank21.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank25.jpg
-/Users/matvii/Desktop/Project Russia/Dataset/Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank10.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC29.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC21.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC10.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC25.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC7.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC3.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC30.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC9.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC22.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC6.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC12.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC27.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC8.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC13.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC5.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC15.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC26.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC2.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC4.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC18.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC32.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC20.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC23.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC24.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC17.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC11.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC33.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/APC/APC31.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background67.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background81.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background54.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background20.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background69.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background2.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background55.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background13.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background44.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background5.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background59.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background7.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background98.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background91.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background16.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background9.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background23.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background31.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background40.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background46.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background107.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background75.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background4.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background92.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background102.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background8.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background15.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background65.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background36.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background100.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background49.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background11.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background68.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background70.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background90.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background79.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background19.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background95.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background85.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background62.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background103.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background72.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background33.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background94.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background83.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background14.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background34.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background35.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background12.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background57.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background6.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background97.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background108.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background86.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background52.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background63.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background17.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background28.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background26.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background66.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background22.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background106.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background38.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background29.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background39.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background58.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background96.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background1.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background73.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background78.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background82.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background47.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background84.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background109.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background10.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background93.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background105.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background30.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background60.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background51.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background56.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background64.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background24.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background74.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background71.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background37.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background50.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Background/background41.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV22.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV23.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV5.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV2.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV18.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV30.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV9.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV21.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV14.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV3.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV20.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV8.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV7.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV15.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV12.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV1.jpeg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV11.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV29.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV27.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV25.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV28.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV26.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV6.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/IFV/IFV10.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank30.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank8.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank13.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank5.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank15.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank6.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank24.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank29.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank1.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank22.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank9.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank14.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank7.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank2.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank18.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank28.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank31.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank16.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank11.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank17.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank4.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank12.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank27.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank21.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank25.jpg
+./Russian-Vehicles-CVAT/obj_train_data/Dataset/Tanks/Tank10.jpg

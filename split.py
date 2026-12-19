@@ -8,6 +8,6 @@ for d in sorted(p for p in root.iterdir() if p.is_dir()):
     random.shuffle(imgs)
     k = max(1, len(imgs) // 5)
     va += imgs[:k]; tr += imgs[k:]
-pathlib.Path("Dataset/train_split.txt").write_text("\n".join(map(str, tr)) + "\n");
-pathlib.Path("Dataset/val_split.txt").write_text("\n".join(map(str, va)) + "\n");
+pathlib.Path("Dataset/train_split.txt").write_text("\n".join("./" + f.relative_to(root.parent.parent.parent).as_posix() for f in tr) + "\n");
+pathlib.Path("Dataset/val_split.txt").write_text("\n".join("./" + f.relative_to(root.parent.parent.parent).as_posix() for f in va) + "\n");
 print("train:", len(tr), "val:", len(va));

@@ -1,0 +1,6 @@
+train: images/train
+val: images/val
+names:
+  0: Infantry Fighting Vehicles
+  1: Tanks
+  2: Armoured Personnel Carries
